@@ -3,7 +3,7 @@
 
 package:
   name: r-gamboostlss
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e6175994b94187202b701df30748b91356367d7c05f41eb0df5c938f4269af83
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
